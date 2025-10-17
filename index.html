@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Menu</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Georgia', serif;
+            background-color: #f5f5f0;
+            padding: 40px 20px;
+        }
+        
+        .menu-container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 60px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        
+        .restaurant-name {
+            font-size: 48px;
+            font-weight: normal;
+            color: #2c5aa0;
+            font-family: 'Lucida Handwriting', cursive;
+            margin-bottom: 10px;
+        }
+        
+        .tagline {
+            color: #2c5aa0;
+            font-size: 14px;
+            letter-spacing: 3px;
+        }
+        
+        .date {
+            color: #2c5aa0;
+            font-size: 14px;
+            margin-top: 30px;
+        }
+        
+        .section-title {
+            font-size: 32px;
+            color: #2c5aa0;
+            margin: 40px 0 25px 0;
+            font-weight: normal;
+        }
+        
+        .menu-item {
+            margin-bottom: 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+        
+        .item-content {
+            flex: 1;
+        }
+        
+        .item-name {
+            font-size: 16px;
+            font-weight: bold;
+            color: #2c5aa0;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 5px;
+        }
+        
+        .item-description {
+            font-size: 14px;
+            color: #666;
+            line-height: 1.4;
+        }
+        
+        .item-price {
+            font-size: 16px;
+            color: #333;
+            font-weight: bold;
+            margin-left: 20px;
+            white-space: nowrap;
+        }
+        
+        .team-section {
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 1px solid #ddd;
+        }
+        
+        .team-title {
+            font-size: 24px;
+            color: #2c5aa0;
+            margin-bottom: 20px;
+        }
+        
+        .team-member {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+            font-size: 14px;
+            color: #2c5aa0;
+        }
+        
+        .footer-notes {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+            font-size: 12px;
+            color: #666;
+            line-height: 1.8;
+        }
+        
+        .footer-notes p {
+            margin-bottom: 10px;
+        }
+        
+        .beverage-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin-top: 40px;
+        }
+        
+        @media (max-width: 768px) {
+            .menu-container {
+                padding: 30px;
+            }
+            
+            .beverage-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        [contenteditable="true"] {
+            outline: 2px dashed transparent;
+            padding: 2px;
+            transition: outline 0.2s;
+        }
+        
+        [contenteditable="true"]:hover {
+            outline-color: #2c5aa0;
+        }
+        
+        [contenteditable="true"]:focus {
+            outline-color: #1a3a70;
+            background-color: #f9f9f9;
+        }
+    </style>
+</head>
+<body>
+    <div class="menu-container">
+        <!-- HEADER -->
+        <div class="header">
+            <div class="restaurant-name" contenteditable="true">El's Where</div>
+            <div class="tagline" contenteditable="true">ESTD 2025</div>
+            <div class="date" contenteditable="true">October 17, 2025</div>
+        </div>
+
+        <!-- APPETIZERS -->
+        <div class="section-title">Appetizers</div>
+        
+        <div class="menu-item">
+            <div class="item-content">
+                <div class="item-name" contenteditable="true">Roasted Peppers</div>
+                <div class="item-description" contenteditable="true">peppers | oregano | balsamic glaze</div>
+            </div>
+            <div class="item-price" contenteditable="true">1</div>
+        </div>
+        
+        <div class="menu-item">
+            <div class="item-content">
+                <div class="item-name" contenteditable="true">Hello, Italy!</div>
+                <div class="item-description" contenteditable="true">burrata | heirloom tomatoes | pesto</div>
+            </div>
+            <div class="item-price" contenteditable="true">1</div>
+        </div>
+        
+        <div class="menu-item">
+            <div class="item-content">
+                <div class="item-name" contenteditable="true">Am Israel Hai!</div>
+                <div class="item-description" contenteditable="true">eggplants | tahini | cilantro</div>
+            </div>
+            <div class="item-price" contenteditable="true">1</div>
+        </div>
+        
+        <div class="menu-item">
+            <div class="item-content">
+                <div class="item-name" contenteditable="true">Carrot Pasta</div>
+                <div class="item-description" contenteditable="true">carrots | oregano | red wine vinegar</div>
+            </div>
+            <div class="item-price" contenteditable="true">1</div>
+        </div>
+
+        <!-- LARGE PLATES -->
+        <div class="section-title">Large</div>
+        
+        <div class="menu-item">
+            <div class="item-content">
+                <div class="item-name" contenteditable="true">Chicken Shashlik</div>
+                <div class="item-description" contenteditable="true">chicken | lemon</div>
+            </div>
+            <div class="item-price" contenteditable="true">1</div>
+        </div>
+        
+        <div class="menu-item">
+            <div class="item-content">
+                <div class="item-name" contenteditable="true">Lamb Shashlik</div>
+                <div class="item-description" contenteditable="true">lamb</div>
+            </div>
+            <div class="item-price" contenteditable="true">1</div>
+        </div>
+
+        <!-- DESSERTS -->
+        <div class="section-title">Desserts</div>
+        
+        <div class="menu-item">
+            <div class="item-content">
+                <div class="item-name" contenteditable="true">Red Wine Pears</div>
+                <div class="item-description" contenteditable="true">pears | vanilla ice cream</div>
+            </div>
+            <div class="item-price" contenteditable="true">1</div>
+        </div>
+
+        <!-- BEVERAGES SECTION -->
+        <div class="beverage-grid">
+            <!-- COCKTAILS -->
+            <div>
+                <div class="section-title">Cocktails</div>
+                
+                <div class="menu-item">
+                    <div class="item-content">
+                        <div class="item-name" contenteditable="true">Negroni</div>
+                        <div class="item-description" contenteditable="true">gin | vermouth | campari</div>
+                    </div>
+                    <div class="item-price" contenteditable="true">1</div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="item-content">
+                        <div class="item-name" contenteditable="true">Hibiscus Lychee</div>
+                        <div class="item-description" contenteditable="true">gin | lychee liquor | hibiscus tea | pomegranate</div>
+                    </div>
+                    <div class="item-price" contenteditable="true">1</div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="item-content">
+                        <div class="item-name" contenteditable="true">G&T</div>
+                        <div class="item-description" contenteditable="true">gin | tonic | lime</div>
+                    </div>
+                    <div class="item-price" contenteditable="true">1</div>
+                </div>
+            </div>
+
+            <!-- WINE -->
+            <div>
+                <div class="section-title">Wine</div>
+                
+                <div class="menu-item">
+                    <div class="item-content">
+                        <div class="item-name" contenteditable="true">Austin Hope</div>
+                        <div class="item-description" contenteditable="true">cabernet sauvignon | california '22</div>
+                    </div>
+                    <div class="item-price" contenteditable="true">1</div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="item-content">
+                        <div class="item-name" contenteditable="true">Hilltop</div>
+                        <div class="item-description" contenteditable="true">cabernet sauvignon | california '22</div>
+                    </div>
+                    <div class="item-price" contenteditable="true">1</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="beverage-grid">
+            <!-- BEER -->
+            <div>
+                <div class="section-title">Beer</div>
+                
+                <div class="menu-item">
+                    <div class="item-content">
+                        <div class="item-name" contenteditable="true">HB</div>
+                        <div class="item-description" contenteditable="true">dunkel | germany</div>
+                    </div>
+                    <div class="item-price" contenteditable="true">8</div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="item-content">
+                        <div class="item-name" contenteditable="true">Westmalle</div>
+                        <div class="item-description" contenteditable="true">tripel | belgium</div>
+                    </div>
+                    <div class="item-price" contenteditable="true">10</div>
+                </div>
+            </div>
+
+            <!-- WHISKEYS -->
+            <div>
+                <div class="section-title">Whiskeys</div>
+                
+                <div class="menu-item">
+                    <div class="item-content">
+                        <div class="item-name" contenteditable="true">Oban Little Bay</div>
+                        <div class="item-description" contenteditable="true">highland</div>
+                    </div>
+                    <div class="item-price" contenteditable="true">16</div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="item-content">
+                        <div class="item-name" contenteditable="true">Oban Distillery Edition</div>
+                        <div class="item-description" contenteditable="true">highland</div>
+                    </div>
+                    <div class="item-price" contenteditable="true">18</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- TEAM SECTION -->
+        <div class="team-section">
+            <div class="team-title">The Team</div>
+            <div class="team-member">
+                <span contenteditable="true">Eli Bernstein</span>
+                <span contenteditable="true">Chef/Owner</span>
+            </div>
+        </div>
+
+        <!-- FOOTER NOTES -->
+        <div class="footer-notes">
+            <p contenteditable="true"><strong>Thank you for joining us for dinner this evening! A 22% service charge may be added to parties of 6 or larger.</strong></p>
+            <p contenteditable="true"><strong>Please inform your server of any allergies or dietary restrictions, as not all ingredients are listed on our menu.</strong></p>
+            <p contenteditable="true"><strong>Consuming raw or uncooked meats, poultry, seafood, shellfish, or eggs may increase your risk of food borne illness, especially if you have medical conditions.</strong></p>
+        </div>
+    </div>
+</body>
+</html>
